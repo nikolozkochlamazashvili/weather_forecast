@@ -32,7 +32,7 @@ let city;
 select.addEventListener("change", function () {
   city = this.value;
   console.log("Value:", city);
-  fetch(`http://api.weatherapi.com/v1/forecast.json?key=3551ac1a3d544ed0965105528260701&q=${city}&days=1&aqi=no&alerts=no`)  
+  fetch(`https://api.weatherapi.com/v1/forecast.json?key=3551ac1a3d544ed0965105528260701&q=${city}&days=1&aqi=no&alerts=no`)  
   .then(res => res.json())
   .then((data) => {
     const morning = data['forecast']['forecastday'][0]['hour'][7];
@@ -166,4 +166,5 @@ rejectBtn.addEventListener('click', (e) => {
     e.preventDefault();
     localStorage.setItem("cookieConsent", "rejected");
     cookieDiv.style.display = "none";
+
 })
