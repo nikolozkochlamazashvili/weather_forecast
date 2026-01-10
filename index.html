@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <img class="logo" src="./images/Logo.PNG" alt="logo">
+        <nav class="nav">
+            <ul>
+                <li><a href="#sect_1" class="link">Home</a></li>
+                <li><a href="#sect_2" class="link">Forecast</a></li>
+                <li><a href="#sect_3" class="link">Special Deals</a></li>
+                <li><a href="#footer1" class="link">Contact</a></li>
+            </ul>
+        </nav>
+        </div>
+        <div id="burger-menu">
+            <span></span>
+        </div>
+    </header>
+    <section id="sect_1">
+        <div class="main-container-1">
+            <div class="text-1">
+                <p class="title-1">The <span>Most Accurate</span> weather forecast for Georgia</p>
+                <p class="paragraph-1">We always make our customer happy by providing
+as correct forecast as possible </p>           
+            </div>
+            <div class="photo-1">
+                <img src="./images/photo_1.PNG" alt="">
+            </div>        
+        </div>
+    </section>
+    <section id = "sect_2">
+        <div class="main-container-2">
+            <div class="top-div">
+                
+                <p>Weather Forecast for Today</p>
+                <select id="city">
+                <option value="" selected> Select city </option>
+                <option value="Tbilisi">Tbilisi</option>
+                <option value="Batumi">Batumi</option>
+                <option value="Kutaisi">Kutaisi</option>
+                <option value="Sighnaghi">Sighnaghi</option>
+                <option value="Gori">Gori</option>
+                </select>
+            </div>
+            <div class="bottom-div">
+                <div class="photo-container">
+                    <img src="./images/morning.jpg" alt="">
+                    <div class="photo-text">
+                        <h2>07:00</h2>
+                        <div class="temp">
+                            <p class="temp-text">Temperature</p>
+                            <p class="temp-num"><span class="temp-span mor">10</span>&deg;C</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Feels Like</p>
+                            <p class="temp-num"><span class="feel-span mor">10</span>&deg;C</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Wind</p>
+                            <p class="temp-num"><span class="wind-span mor">10</span> KM/H</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Humidity</p>
+                            <p class="temp-num"><span class="hum-span mor">10</span>%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-container">
+                    <img src="./images/afternoon.jpg" alt="">
+                    <div class="photo-text">
+                        <h2>14:00</h2>
+                        <div class="temp">
+                            <p class="temp-text">Temperature</p>
+                            <p class="temp-num"><span class="temp-span aft">10</span>&deg;C</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Feels Like</p>
+                            <p class="temp-num"><span class="feel-span aft">10</span>&deg;C</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Wind</p>
+                            <p class="temp-num"><span class="wind-span aft">10</span> KM/H</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Humidity</p>
+                            <p class="temp-num"><span class="hum-span aft">10</span>%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-container">
+                    <img src="./images/evening.jpg" alt="">
+                    <div class="photo-text">
+                        <h2>20:00</h2>
+                        <div class="temp">
+                            <p class="temp-text">Temperature</p>
+                            <p class="temp-num"><span class="temp-span evn">10</span>&deg;C</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Feels Like</p>
+                            <p class="temp-num"><span class="feel-span evn">10</span>&deg;C</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Wind</p>
+                            <p class="temp-num"><span class="wind-span evn">10</span> KM/H</p>
+                        </div>
+                        <div class="temp">
+                            <p class="temp-text">Humidity</p>
+                            <p class="temp-num"><span class="hum-span evn">10</span>%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="sect_3">
+        <div class="container">
+            <div class="header">
+                <h2>Enter your Email</h2>
+                <p class="little-paragraph">Get information about harsh weather</p>
+            </div>
+            <form class="form" id="form">
+                <div class="form-control">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter your Username">
+                    <i class="fa fa-smile-o"></i>
+                    <i class="fa fa-frown-o"></i>
+                    <p class="errorMessage">Error Message</p>
+                </div>
+
+                <div class="form-control">
+                    <label for="surname">Surname</label>
+                    <input type="text" id="surname" placeholder="Enter your Surname">
+                    <i class="fa fa-smile-o"></i>
+                    <i class="fa fa-frown-o"></i>
+                    <p class="errorMessage">Error Message</p>
+                </div>
+
+                <div class="form-control">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your Email">
+                    <i class="fa fa-smile-o"></i>
+                    <i class="fa fa-frown-o"></i>
+                    <p class="errorMessage">Error Message</p>
+                </div>
+                <button>Submit</button>
+            </form>
+
+            <div class="complete-modal">
+                <h2>Successful!</h2>
+            </div>
+        </div>
+    </section>
+    <footer id="footer1">
+        <img src="./images/Logo.PNG" alt="Logo" class="foot-logo">
+        <div class="contact">
+            <p><i class="fa-brands fa-facebook"></i> <a href="https://www.facebook.com/" class="icon fa" target="_blank"> Facebook</a></p>
+            <p><i class="fa-brands fa-x-twitter"></i> <a href="https://x.com/" class="icon tw" target="_blank"> Twitter</a></p>
+            <p><i class="fa-brands fa-instagram"></i> <a href="https://www.instagram.com/" class="icon in" target="_blank"> Instagram</a></p>
+            <p><i class="fa-brands fa-google"></i> <a href="https://mail.google.com/" class="icon go" target="_blank"> Gmail</a></p>
+        </div>
+    </footer>
+    <div class="cookie-outer" id="cookie-outer">
+        <div class="cookie">
+            <p>We use cookies to improve your browsing experience, analyze site traffic, and personalize content. 
+            By continuing to use this website, you consent to the use of cookies in accordance with our Privacy Policy. 
+            </p>
+            <div class="button-div">
+                <button class="accept" id="accept">Accept All</button>
+                <button class="reject" id="reject">Reject All</button>
+            </div>            
+        </div>
+    </div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
